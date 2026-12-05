@@ -13,6 +13,11 @@
 
 ## [Unreleased]
 
+### 追加
+- GitHub の Social preview 画像（`assets/social-preview.png`、1280×640）。リポジトリのリンクを共有したときに表示されます。
+  元データ（`assets/social-preview.html`）と作り直すスクリプト（`scripts/render-social-preview.js`）つき。
+  設定は管理者が画面から行います（[CONTRIBUTING](CONTRIBUTING.md#social-previewリンクを共有したときの画像)）
+
 ## [0.16.0] - 2026-11-09
 
 v0.3.0 以来のリリース（v0.4.0〜v0.15.0 の変更をすべて含む）。Tenbin（天秤）としての最初のリリース。

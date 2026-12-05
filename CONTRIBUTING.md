@@ -185,6 +185,24 @@ project/
 | `assets/favicon.svg` | ファビコン（ダークモードでは支柱が明るい色に変わる） |
 | `assets/favicon-32.png` | SVG のファビコンに対応しないブラウザ用 |
 | `assets/apple-touch-icon.png` | ホーム画面用（180×180、白背景） |
+| `assets/social-preview.png` | GitHub の Social preview（1280×640）。リポジトリのリンクを共有したときに表示される画像 |
+| `assets/social-preview.html` | Social preview の元データ（`node scripts/render-social-preview.js` で PNG にする） |
+
+### Social preview（リンクを共有したときの画像）
+
+左に天秤のマーク、右にロゴタイプと、ポジティブ・ネガティブの例文を1つずつ置き、
+**判定の根拠の語に印が付く**（画面の「文中の語」と同じ表示）ことを見せています。
+色は画面と同じ（緑 `#2e7d32`・赤 `#c62828`・墨 `#263238`・灰青 `#607d8b`）、
+文字は Inter と Noto Sans JP（どちらも SIL OFL）です。端から 64px 以上は文字を置かないので、四隅が切られても読めます。
+
+GitHub には API で設定する方法がないため、リポジトリの管理者が画面から設定します。
+
+1. リポジトリの **Settings → General** を開く
+2. **Social preview** の **Edit → Upload an image…** で `assets/social-preview.png` を選ぶ
+
+画像を変えるときは `assets/social-preview.html` を編集し、`node scripts/render-social-preview.js` で PNG を作り直します
+（Playwright が必要。フォントは一時フォルダに npm から取得し、このプロジェクトの依存関係には加えません）。
+`tests/assets.test.js` が、PNG が 1280×640・1MB 未満であることと、ロゴと同じ図形を使っていることを確かめます。
 
 ---
 
