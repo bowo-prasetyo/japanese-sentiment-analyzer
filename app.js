@@ -618,12 +618,22 @@ const SiteHeader = {
   `
 };
 
+// Instruments は Bowo Prasetyo のアプリをすべて並べたページ。フッターの最後にリンクする。
+// 追跡用・言語用のパラメーターは付けない（ページは英語のみ）。目盛りの印は Instruments のマークで、
+// 文字と同じ色。読み上げではリンクの文字だけを読むよう aria-hidden にする。
+const INSTRUMENTS_URL = "https://bowo-prasetyo.github.io/projects/";
+
 const SiteFooter = {
+  data() {
+    return { instrumentsUrl: INSTRUMENTS_URL };
+  },
   template: `
     <footer class="footer">
       <router-link to="/dev">開発者向け（評価・デバッグ）</router-link>
       ・
       <a href="https://github.com/bowo-prasetyo/japanese-sentiment-analyzer">GitHub</a>
+      ・
+      <a class="instruments" :href="instrumentsUrl"><svg class="instruments-mark" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M12 12 17 6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /><circle cx="12" cy="12" r="2" fill="currentColor" /></svg>Instruments：Bowo Prasetyo のアプリ一覧</a>
     </footer>
   `
 };
