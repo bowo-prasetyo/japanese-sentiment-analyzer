@@ -6,8 +6,8 @@ import { readRepoFile } from "../scripts/cdn-scripts.js";
 
 const app = readRepoFile("app.js").toString();
 
-test("フッターは Instruments に、パラメーターの付かない素のリンクで飛ぶ", () => {
-  assert.match(app, /const INSTRUMENTS_URL = "https:\/\/bowo-prasetyo\.github\.io\/projects\/";/);
+test("フッターは Instruments の日本語版に、パラメーターの付かない素のリンクで飛ぶ", () => {
+  assert.match(app, /const INSTRUMENTS_URL = "https:\/\/bowo-prasetyo\.github\.io\/projects\/ja\/";/);
   const footer = app.slice(app.indexOf("const SiteFooter"), app.indexOf("// ===== 一般向け画面"));
   assert.match(footer, /<a class="instruments" :href="instrumentsUrl">/);
   assert.match(footer, /Instruments：Bowo Prasetyo のアプリ一覧<\/a>/);

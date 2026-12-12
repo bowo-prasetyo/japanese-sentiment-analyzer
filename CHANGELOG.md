@@ -17,8 +17,8 @@
 - GitHub の Social preview 画像（`assets/social-preview.png`、1280×640）。リポジトリのリンクを共有したときに表示されます。
   元データ（`assets/social-preview.html`）と作り直すスクリプト（`scripts/render-social-preview.js`）つき。
   設定は管理者が画面から行います（[CONTRIBUTING](CONTRIBUTING.md#social-previewリンクを共有したときの画像)）
-- フッターに [Instruments](https://bowo-prasetyo.github.io/projects/)（Bowo Prasetyo のアプリをすべて並べたページ）へのリンク。
-  文字と同じ色の目盛りの印つき。追跡用のパラメーターは付けません。
+- フッターに [Instruments](https://bowo-prasetyo.github.io/projects/ja/)（Bowo Prasetyo のアプリをすべて並べたページ）へのリンク。
+  文字と同じ色の目盛りの印つき。画面と同じ日本語版のページに飛びます。追跡用のパラメーターは付けません。
 
 ## [0.16.0] - 2026-11-09
 

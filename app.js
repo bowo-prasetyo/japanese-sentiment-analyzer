@@ -619,9 +619,10 @@ const SiteHeader = {
 };
 
 // Instruments は Bowo Prasetyo のアプリをすべて並べたページ。フッターの最後にリンクする。
-// 追跡用・言語用のパラメーターは付けない（ページは英語のみ）。目盛りの印は Instruments のマークで、
-// 文字と同じ色。読み上げではリンクの文字だけを読むよう aria-hidden にする。
-const INSTRUMENTS_URL = "https://bowo-prasetyo.github.io/projects/";
+// Tenbin の画面は日本語だけなので、Instruments の日本語版（ja/）に飛ぶ。追跡用のパラメーターや
+// クエリは付けない。目盛りの印は Instruments のマークで、文字と同じ色。読み上げではリンクの
+// 文字だけを読むよう aria-hidden にする。
+const INSTRUMENTS_URL = "https://bowo-prasetyo.github.io/projects/ja/";
 
 const SiteFooter = {
   data() {
